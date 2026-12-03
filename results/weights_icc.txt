@@ -1,0 +1,4 @@
+ML: ICC 0.63; side-averaged range across a walker's blocks median 0.33 (36 walkers); IQR across cells 0.70
+AP: ICC 0.32; side-averaged range across a walker's blocks median 0.27 (36 walkers); IQR across cells 0.45
+ML: median weight per walker, YA + OA + PD first session (30 walkers) 0.88 (bootstrap 95% CI 0.74-1.16)
+AP: median weight per walker, YA + OA + PD first session (30 walkers) 1.10 (bootstrap 95% CI 1.02-1.15)

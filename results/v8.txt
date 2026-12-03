@@ -1,0 +1,91 @@
+steps 46430, participants 30, walker-sessions 40, cells 216, steady 38391
+
+1. Linear mixed model, within-cell centred; weights in units of the pendulum's (1 and 1/w0)
+  ML one intercept per participant, uncentred: position 2.247, velocity -0.104
+  ML all    conv=True  position 0.957 (0.847-1.067)  velocity 0.916 (0.763-1.068)  SD participant [0.287 0.369]  SD session/cell {cell_x1: 0.215, cell_x2: 0.279, sess_x1: 0.055, sess_x2: 0.194}  n 46430
+  ML steady conv=True  position 1.028 (0.903-1.152)  velocity 0.979 (0.806-1.153)  SD participant [0.333 0.429]  SD session/cell {cell_x1: 0.209, cell_x2: 0.266, sess_x1: 0.000, sess_x2: 0.216}  n 38391
+  ML condition x weight: LR chi2(6) = 6.33, p = 0.387 (conv=True)
+  ML SD of a walker-session's weights (participant and session levels): 0.29, 0.42
+  AP one intercept per participant, uncentred: position 0.881, velocity 0.727
+  AP all    conv=True  position 0.838 (0.746-0.930)  velocity 1.107 (1.026-1.188)  SD participant [0. 0.]  SD session/cell {cell_x1: 0.227, cell_x2: 0.244, sess_x1: 0.271, sess_x2: 0.222}  n 46430
+  AP steady conv=True  position 0.877 (0.786-0.969)  velocity 1.116 (1.040-1.192)  SD participant [0.228 0.136]  SD session/cell {cell_x1: 0.181, cell_x2: 0.220, sess_x1: 0.081, sess_x2: 0.142}  n 38391
+  AP condition x weight: LR chi2(6) = 5.09, p = 0.532 (conv=True)
+  AP SD of a walker-session's weights (participant and session levels): 0.27, 0.22
+
+2. SFP against W&S (held-out RMSE, mm), per participant (n = 30)
+  updated, 3+ earlier steps (bin)      ML  SFP  21.24  WS 136.99  diff +115.75  SFP better 30/30  p 0.0000
+  updated, 3+ earlier steps (bin)      AP  SFP  19.73  WS  73.97  diff +54.24  SFP better 30/30  p 0.0000
+  updated, 5+ earlier steps (bin)      ML  SFP  21.18  WS  26.02  diff  +4.84  SFP better 26/30  p 0.0001
+  updated, 5+ earlier steps (bin)      AP  SFP  19.40  WS  28.06  diff  +8.66  SFP better 28/30  p 0.0000
+  updated, 10+ earlier steps (bin)     ML  SFP  23.74  WS  25.26  diff  +1.52  SFP better 24/30  p 0.0015
+  updated, 10+ earlier steps (bin)     AP  SFP  21.76  WS  21.97  diff  +0.21  SFP better 21/30  p 0.0841
+  updated, 20+ earlier steps (bin)     ML  SFP  27.06  WS  27.03  diff  -0.03  SFP better 18/30  p 0.8078
+  updated, 20+ earlier steps (bin)     AP  SFP  31.18  WS  32.61  diff  +1.43  SFP better 20/30  p 0.0384
+  updated, 30+ earlier steps (bin)     ML  SFP  27.44  WS  26.99  diff  -0.45  SFP better 16/30  p 0.5291
+  updated, 30+ earlier steps (bin)     AP  SFP  33.52  WS  33.84  diff  +0.33  SFP better 20/30  p 0.1642
+  updated, 50+ earlier steps (bin)     ML  SFP  27.73  WS  26.90  diff  -0.83  SFP better 8/30  p 0.0002
+  updated, 50+ earlier steps (bin)     AP  SFP  35.35  WS  34.69  diff  -0.66  SFP better 11/30  p 0.1191
+  updated, 100+ earlier steps (bin)    ML  SFP  27.43  WS  26.37  diff  -1.06  SFP better 8/30  p 0.0005
+  updated, 100+ earlier steps (bin)    AP  SFP  37.09  WS  36.65  diff  -0.44  SFP better 12/30  p 0.1981
+  calibrated on 10 steps               ML  SFP_10  29.92  WS_10  33.06  diff  +3.15  SFP_10 better 25/30  p 0.0000
+  calibrated on 10 steps               AP  SFP_10  37.58  WS_10  40.24  diff  +2.67  SFP_10 better 26/30  p 0.0000
+  calibrated on 20 steps               ML  SFP_20  29.27  WS_20  30.45  diff  +1.19  SFP_20 better 22/30  p 0.0128
+  calibrated on 20 steps               AP  SFP_20  36.96  WS_20  38.41  diff  +1.45  SFP_20 better 26/30  p 0.0001
+  calibrated on 30 steps               ML  SFP_30  29.12  WS_30  29.71  diff  +0.59  SFP_30 better 18/30  p 0.1460
+  calibrated on 30 steps               AP  SFP_30  36.55  WS_30  38.22  diff  +1.67  SFP_30 better 26/30  p 0.0000
+  calibrated on 50 steps               ML  SFP_50  28.55  WS_50  28.44  diff  -0.11  SFP_50 better 13/30  p 0.6120
+  calibrated on 50 steps               AP  SFP_50  35.78  WS_50  36.84  diff  +1.06  SFP_50 better 23/30  p 0.0040
+  calibrated on 100 steps              ML  SFP_100  27.50  WS_100  26.68  diff  -0.81  SFP_100 better 9/30  p 0.0175
+  calibrated on 100 steps              AP  SFP_100  34.44  WS_100  34.43  diff  -0.02  SFP_100 better 13/30  p 0.5028
+  refitted after every step            ML  B_MA_expand  27.12  A_MA_expand  26.15  diff  -0.97  B_MA_expand better 4/30  p 0.0000
+  refitted after every step            AP  B_MA_expand  34.35  A_MA_expand  33.65  diff  -0.70  B_MA_expand better 12/30  p 0.0106
+  SFP updated vs frozen after 50       ML  B_MA_expand  27.12  B_MA_frozen  28.37  diff  +1.25  B_MA_expand better 28/30  p 0.0000
+  SFP updated vs frozen after 50       AP  B_MA_expand  34.35  B_MA_frozen  35.95  diff  +1.60  B_MA_expand better 30/30  p 0.0000
+  causal, calibrated on 10 steps       ML  SFP_10  32.37  WS_10  35.30  diff  +2.93  SFP_10 better 25/30  p 0.0032
+  causal, calibrated on 10 steps       AP  SFP_10  41.94  WS_10  43.33  diff  +1.39  SFP_10 better 21/30  p 0.0841
+  causal, refitted after every step    ML  B_MA_expand  28.82  A_MA_expand  27.90  diff  -0.92  B_MA_expand better 7/30  p 0.0000
+  causal, refitted after every step    AP  B_MA_expand  37.50  A_MA_expand  35.91  diff  -1.59  B_MA_expand better 5/30  p 0.0000
+  offset rules with the pendulum's weights, refitted, scored after step 50 (per participant, mm):
+    running mean      27.12 /  34.35
+    frozen after 50   28.37 /  35.95
+    last 10           27.44 /  34.41
+    last 20           26.86 /  33.85
+    last 30           26.68 /  33.72
+    last 40           26.66 /  33.75
+    last 50           26.69 /  33.77
+    one lag           26.82 /  33.47
+    two lags          26.83 /  33.56
+    three lags        26.83 /  33.62
+    linear trend      26.86 /  34.13
+  XCoM vs CoM position alone           ML  xcom  27.12  pos  31.10  diff  +3.98  xcom better 27/30  p 0.0000
+  XCoM vs CoM position alone           AP  xcom  34.35  pos  40.29  diff  +5.94  xcom better 30/30  p 0.0000
+  pendulum vs other participants' weights ML  pend  27.12  pop  27.14  diff  +0.02  pend better 15/30  p 0.8712
+  pendulum vs other participants' weights AP  pend  34.35  pop  34.08  diff  -0.27  pend better 11/30  p 0.0767
+
+3. Pendulum-prior regression, per participant
+  ML prior worth (median over participants) 11 and 8 steps
+  AP prior worth (median over participants) 13 and 26 steps
+  pendulum prior vs W&S, refitted      ML  PP  26.07  A_MA_expand  26.15  diff  +0.09  PP better 24/30  p 0.0001
+  pendulum prior vs W&S, refitted      AP  PP  33.41  A_MA_expand  33.65  diff  +0.23  PP better 28/30  p 0.0000
+  pendulum prior vs W&S, 10-step cal.  ML  PP_10  29.71  WS_10  33.06  diff  +3.35  PP_10 better 28/30  p 0.0000
+  pendulum prior vs W&S, 10-step cal.  AP  PP_10  37.13  WS_10  40.24  diff  +3.11  PP_10 better 28/30  p 0.0000
+  pendulum prior vs SFP, 10-step cal.  ML  PP_10  29.71  SFP_10  29.92  diff  +0.21  PP_10 better 17/30  p 0.3184
+  pendulum prior vs SFP, 10-step cal.  AP  PP_10  37.13  SFP_10  37.58  diff  +0.45  PP_10 better 19/30  p 0.1909
+  pendulum prior vs SFP, 1+ earlier    ML  PP  25.43  SFP  25.39  diff  -0.04  PP better 16/30  p 0.9677
+  pendulum prior vs SFP, 1+ earlier    AP  PP  22.40  SFP  22.45  diff  +0.05  PP better 16/30  p 0.5838
+  pendulum prior vs SFP, 3+ earlier    ML  PP  21.09  SFP  21.24  diff  +0.15  PP better 19/30  p 0.1294
+  pendulum prior vs SFP, 3+ earlier    AP  PP  19.60  SFP  19.73  diff  +0.13  PP better 19/30  p 0.0577
+  pendulum prior vs SFP, 5+ earlier    ML  PP  20.84  SFP  21.18  diff  +0.34  PP better 19/30  p 0.1981
+  pendulum prior vs SFP, 5+ earlier    AP  PP  18.80  SFP  19.40  diff  +0.60  PP better 22/30  p 0.0011
+  pendulum prior vs SFP, 10+ earlier   ML  PP  23.72  SFP  23.74  diff  +0.02  PP better 16/30  p 0.5561
+  pendulum prior vs SFP, 10+ earlier   AP  PP  20.79  SFP  21.76  diff  +0.97  PP better 20/30  p 0.0277
+  pendulum prior vs SFP, 20+ earlier   ML  PP  26.39  SFP  27.06  diff  +0.67  PP better 18/30  p 0.0175
+  pendulum prior vs SFP, 20+ earlier   AP  PP  30.68  SFP  31.18  diff  +0.51  PP better 21/30  p 0.0277
+  pendulum prior vs SFP, 30+ earlier   ML  PP  26.65  SFP  27.44  diff  +0.79  PP better 20/30  p 0.0032
+  pendulum prior vs SFP, 30+ earlier   AP  PP  32.82  SFP  33.52  diff  +0.70  PP better 15/30  p 0.2054
+  pendulum prior vs SFP, 50+ earlier   ML  PP  26.73  SFP  27.73  diff  +1.00  PP better 25/30  p 0.0000
+  pendulum prior vs SFP, 50+ earlier   AP  PP  34.28  SFP  35.35  diff  +1.06  PP better 25/30  p 0.0002
+  pendulum prior vs SFP, 100+ earlier  ML  PP  26.31  SFP  27.43  diff  +1.12  PP better 23/30  p 0.0001
+  pendulum prior vs SFP, 100+ earlier  AP  PP  36.41  SFP  37.09  diff  +0.68  PP better 18/30  p 0.0523
+
+Steady scored steps within 2 SD of the steady SPE on both axes: mean 90.9% (range 84.0-94.9%) over 40 walker-sessions

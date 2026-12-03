@@ -1,0 +1,7 @@
+PD1 vs OA ML: all 29.4 vs 27.0 (p 0.557) | without crossing steps 26.8 vs 26.1 (p 0.846) | matched blocks 29.4 vs 27.4 (p 0.625, n 10)
+PD1 vs OA AP: all 37.0 vs 29.2 (p 0.037) | without crossing steps 27.5 vs 24.2 (p 0.275) | matched blocks 36.9 vs 30.1 (p 0.160, n 10)
+PD1 vs PD2 ML: all 29.4 vs 26.3 (p 0.492) | without crossing steps 26.8 vs 23.8 (p 0.232) | matched blocks 30.0 vs 26.6 (p 0.109, n 7)
+PD1 vs PD2 AP: all 37.0 vs 43.3 (p 0.084) | without crossing steps 27.5 vs 26.2 (p 0.922) | matched blocks 42.6 vs 41.3 (p 0.375, n 7)
+OA vs YA ML: all 27.0 vs 24.5 (p 0.529) | without crossing steps 26.1 vs 22.9 (p 0.481) | matched blocks 26.3 vs 24.4 (p 0.739, n (10, 10))
+OA vs YA AP: all 29.2 vs 31.5 (p 0.739) | without crossing steps 24.2 vs 22.3 (p 0.075) | matched blocks 27.3 vs 31.4 (p 0.529, n (10, 10))
+SPE SD without crossing steps: YA 22.9/22.3 | OA 26.1/24.2 | PD1 26.8/27.5 | PD2 23.8/26.2

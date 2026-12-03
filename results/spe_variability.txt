@@ -1,0 +1,2 @@
+ML: SPE SD vs SD of step width: rho +0.94 (p 4.4e-19); SPE/raw 0.90. PD1 vs OA: SPE 29.4 vs 27.0 (p 0.557, AUC 0.65); raw SD 34.9 vs 30.5 (p 0.275, AUC 0.68)
+AP: SPE SD vs SD of step length: rho +0.91 (p 2.5e-16); SPE/raw 0.73. PD1 vs OA: SPE 37.0 vs 29.2 (p 0.037, AUC 0.71); raw SD 54.5 vs 39.4 (p 0.010, AUC 0.81)
