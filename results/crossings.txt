@@ -1,0 +1,29 @@
+SPE SD per walker-session (cell SD over > 5 scored steps, mean over cells)
+  steady ML (mm)                 YA 22.2±7.9 OA 25.1±7.6 PD1 25.2±6.1 PD2 22.0±6.2 | PD1-OA p 1.000 PD1-PD2 p 0.105 OA-YA p 0.436
+  steady AP (mm)                 YA 21.9±13.1 OA 21.8±5.4 PD1 22.3±7.1 PD2 20.5±6.9 | PD1-OA p 0.922 PD1-PD2 p 0.492 OA-YA p 0.190
+  noncross ML (mm)               YA 22.9±7.8 OA 26.1±7.3 PD1 26.8±6.8 PD2 23.8±6.0 | PD1-OA p 0.846 PD1-PD2 p 0.232 OA-YA p 0.481
+  noncross AP (mm)               YA 22.3±10.8 OA 24.2±5.7 PD1 27.5±9.2 PD2 26.2±7.9 | PD1-OA p 0.275 PD1-PD2 p 0.922 OA-YA p 0.075
+
+Conventional foot placement control, R2 of the in-sample Wang-Srinivasan fit on steady steps
+  R2 ML, state at TO             YA 0.30±0.15 OA 0.35±0.14 PD1 0.41±0.15 PD2 0.42±0.14 | PD1-OA p 0.375 PD1-PD2 p 0.770 OA-YA p 0.684
+  R2 AP, state at TO             YA 0.47±0.14 OA 0.48±0.07 PD1 0.49±0.14 PD2 0.48±0.13 | PD1-OA p 0.846 PD1-PD2 p 0.695 OA-YA p 0.739
+  R2 ML, state at MS             YA 0.39±0.15 OA 0.38±0.15 PD1 0.47±0.13 PD2 0.46±0.13 | PD1-OA p 0.322 PD1-PD2 p 0.770 OA-YA p 0.971
+  R2 AP, state at MS             YA 0.56±0.17 OA 0.62±0.07 PD1 0.67±0.10 PD2 0.62±0.09 | PD1-OA p 0.105 PD1-PD2 p 0.232 OA-YA p 1.000
+
+Table 3: RMS relative to the walker-session's steady steps (mean over walker-sessions, >= 5 steps), SPE | FPE; signed SPE (mm) mean over walker-sessions
+  before 2  ML x1.19 | x1.21  AP x2.25 | x2.27  signed ML +0.2 AP -15.6  n 38  AP signed by group YA -14 OA -13 PD1 -21 PD2 -15
+  before 1  ML x1.42 | x1.47  AP x2.53 | x2.65  signed ML +1.3 AP +17.9  n 38  AP signed by group YA +14 OA +14 PD1 +22 PD2 +21
+  lead      ML x2.08 | x2.17  AP x6.80 | x6.30  signed ML +3.7 AP +106.1  n 38  AP signed by group YA +78 OA +97 PD1 +115 PD2 +130
+  trail     ML x2.08 | x2.18  AP x3.60 | x3.53  signed ML -1.7 AP -27.5  n 36  AP signed by group YA -4 OA -22 PD1 -37 PD2 -41
+  after 1   ML x1.60 | x1.62  AP x1.89 | x1.96  signed ML -1.6 AP -9.4  n 38  AP signed by group YA -2 OA -12 PD1 -9 PD2 -14
+  after 2   ML x1.31 | x1.33  AP x1.25 | x1.29  signed ML -0.1 AP -1.0  n 38  AP signed by group YA +5 OA -4 PD1 +2 PD2 -6
+  after 3   ML x1.17 | x1.17  AP x1.10 | x1.11  signed ML -1.6 AP -2.3  n 38  AP signed by group YA +5 OA -3 PD1 -4 PD2 -7
+  after 4   ML x1.13 | x1.13  AP x1.02 | x1.05  signed ML -1.6 AP -0.9  n 38  AP signed by group YA +4 OA -0 PD1 -3 PD2 -3
+
+Recovery after crossing runs (first step with both axes within 2 SD of the walker-session's steady SPE)
+  907 runs, 38 walker-sessions; by step 1/2/3: 64% / 90% / 97%; none within six: 0
+    YA: 65% / 91% / 98%
+    OA: 65% / 90% / 98%
+    PD1: 64% / 90% / 96%
+    PD2: 63% / 88% / 96%
+  recovery step (mean per walker) YA 1.46±0.24 OA 1.43±0.16 PD1 1.54±0.31 PD2 1.55±0.22 | PD1-OA p 0.359 PD1-PD2 p 0.846 OA-YA p 0.931

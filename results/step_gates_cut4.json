@@ -1,0 +1,25 @@
+{
+ "blocks_left_out": [
+  "P02_2-V1",
+  "P05_1-V3",
+  "P05_2-V2",
+  "P07_2-V2",
+  "P07_2-V3",
+  "P10_2-V2",
+  "P10_2-V3",
+  "Y08-V2",
+  "Y08-V3",
+  "Y10-V3"
+ ],
+ "candidates": 47190,
+ "kept": 46419,
+ "foot_advance": 4,
+ "gait_speed": 22,
+ "pendulum_length": 8,
+ "rejected_frame": 613,
+ "swing_time": 23,
+ "window_edge": 101,
+ "pendulum_length_by_participant": {
+  "Y09": 8
+ }
+}

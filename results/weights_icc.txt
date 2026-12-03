@@ -1,0 +1,2 @@
+ML: ICC 0.63; side-averaged range across a walker's blocks median 0.33 (36 walkers); IQR across cells 0.70
+AP: ICC 0.32; side-averaged range across a walker's blocks median 0.27 (36 walkers); IQR across cells 0.45

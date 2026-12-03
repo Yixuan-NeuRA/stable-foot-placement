@@ -1,0 +1,277 @@
+SFP and Wang & Srinivasan regression, one grid of estimators
+steps.csv | dropped: none | kept: P01_1, P02_1, P03_1, P04_1, P05_1, P06_1, P07_1, P08_1, P09_1, P10_1
+participants 10 | blocks 28 | cells 56 | steps 12156 | warm-up 50 | scored steps per cell 167 | total scored 9356
+checks passed: every rule causal and empty in its warm-up; refits exact
+
+Held-out RMSE of the landing about the target (mm), mean of the 10 participants
+                                                         A: fitted       B: pendulum
+                                                       ML       AP       ML       AP
+  moving average frozen after 50 steps               32.1     42.3     32.3     41.0
+  moving average refitted, all steps                 28.9     36.5     30.5     38.5
+  moving average refitted, last 10 steps             33.4     45.5     30.3     37.8
+  moving average refitted, last 20 steps             30.0     40.1     29.7     37.1
+  moving average refitted, last 30 steps             29.3     37.9     29.5     37.0
+  moving average refitted, last 40 steps             29.0     37.3     29.6     37.3
+  moving average refitted, last 50 steps             28.8     36.7     29.6     37.4
+  least squares  frozen after 50 steps               32.3     42.8     32.5     40.4
+  least squares  refitted, all steps                 28.6     36.7     29.8     37.4
+  least squares  refitted, last 10 steps             37.1     53.4     33.7     57.6
+  least squares  refitted, last 20 steps             30.6     43.5     30.4     39.8
+  least squares  refitted, last 30 steps             29.5     39.4     29.9     38.1
+  least squares  refitted, last 40 steps             29.0     38.4     29.6     37.7
+  least squares  refitted, last 50 steps             28.7     37.4     29.5     37.4
+  linear trend   frozen after 50 steps               49.9     52.8     49.2     55.1
+  linear trend   refitted, all steps                 28.5     36.6     29.8     37.7
+  linear trend   refitted, last 10 steps             39.6     52.3     35.0     43.7
+  linear trend   refitted, last 20 steps             32.1     42.7     31.7     39.5
+  linear trend   refitted, last 30 steps             30.7     39.5     30.8     38.4
+  linear trend   refitted, last 40 steps             29.8     38.3     30.3     37.8
+  linear trend   refitted, last 50 steps             29.4     37.5     30.1     37.7
+  best constant (in sample)                          27.4     34.2     29.6     37.0
+  best memory (in sample)                            28.2     35.6     29.2     36.3
+  two lags, refitted, all steps                       nan      nan     29.7     37.3
+  three lags, refitted, all steps                     nan      nan     29.6     37.3
+  SFP (XCoM + the selected rule)                                       30.5     38.5
+
+SFP against each of the 21 A rules (+: SFP better)
+  ML  moving average frozen after 50 steps          +1.64 mm   t(9) =  1.76  p = 0.1121 | Wilcoxon p = 0.0840 | better in 8/10
+  AP  moving average frozen after 50 steps          +3.80 mm   t(9) =  1.50  p = 0.1686 | Wilcoxon p = 0.0488 | better in 8/10
+  ML  moving average refitted, all steps            -1.64 mm   t(9) = -2.68  p = 0.0253 | Wilcoxon p = 0.0059 | better in 1/10
+  AP  moving average refitted, all steps            -2.00 mm   t(9) = -1.37  p = 0.2040 | Wilcoxon p = 0.1309 | better in 2/10
+  ML  moving average refitted, last 10 steps        +2.93 mm   t(9) =  2.54  p = 0.0319 | Wilcoxon p = 0.0273 | better in 9/10
+  AP  moving average refitted, last 10 steps        +7.02 mm   t(9) =  2.43  p = 0.0383 | Wilcoxon p = 0.0645 | better in 9/10
+  ML  moving average refitted, last 20 steps        -0.51 mm   t(9) = -0.62  p = 0.5535 | Wilcoxon p = 1.0000 | better in 6/10
+  AP  moving average refitted, last 20 steps        +1.65 mm   t(9) =  0.71  p = 0.4946 | Wilcoxon p = 0.0840 | better in 9/10
+  ML  moving average refitted, last 30 steps        -1.20 mm   t(9) = -1.54  p = 0.1583 | Wilcoxon p = 0.2324 | better in 3/10
+  AP  moving average refitted, last 30 steps        -0.62 mm   t(9) = -0.31  p = 0.7611 | Wilcoxon p = 0.1602 | better in 7/10
+  ML  moving average refitted, last 40 steps        -1.51 mm   t(9) = -1.89  p = 0.0917 | Wilcoxon p = 0.0840 | better in 3/10
+  AP  moving average refitted, last 40 steps        -1.21 mm   t(9) = -0.61  p = 0.5548 | Wilcoxon p = 0.4316 | better in 7/10
+  ML  moving average refitted, last 50 steps        -1.70 mm   t(9) = -2.22  p = 0.0532 | Wilcoxon p = 0.0645 | better in 3/10
+  AP  moving average refitted, last 50 steps        -1.83 mm   t(9) = -0.96  p = 0.3604 | Wilcoxon p = 0.7695 | better in 5/10
+  ML  least squares  frozen after 50 steps          +1.82 mm   t(9) =  1.68  p = 0.1268 | Wilcoxon p = 0.1309 | better in 7/10
+  AP  least squares  frozen after 50 steps          +4.26 mm   t(9) =  1.71  p = 0.1216 | Wilcoxon p = 0.0137 | better in 9/10
+  ML  least squares  refitted, all steps            -1.91 mm   t(9) = -2.95  p = 0.0161 | Wilcoxon p = 0.0137 | better in 2/10
+  AP  least squares  refitted, all steps            -1.81 mm   t(9) = -1.23  p = 0.2504 | Wilcoxon p = 0.3223 | better in 4/10
+  ML  least squares  refitted, last 10 steps        +6.62 mm   t(9) =  3.92  p = 0.0035 | Wilcoxon p = 0.0039 | better in 9/10
+  AP  least squares  refitted, last 10 steps       +14.91 mm   t(9) =  4.14  p = 0.0025 | Wilcoxon p = 0.0059 | better in 9/10
+  ML  least squares  refitted, last 20 steps        +0.14 mm   t(9) =  0.15  p = 0.8826 | Wilcoxon p = 0.7695 | better in 6/10
+  AP  least squares  refitted, last 20 steps        +4.96 mm   t(9) =  1.79  p = 0.1079 | Wilcoxon p = 0.0645 | better in 9/10
+  ML  least squares  refitted, last 30 steps        -0.95 mm   t(9) = -1.11  p = 0.2978 | Wilcoxon p = 0.3750 | better in 3/10
+  AP  least squares  refitted, last 30 steps        +0.88 mm   t(9) =  0.42  p = 0.6859 | Wilcoxon p = 0.0840 | better in 9/10
+  ML  least squares  refitted, last 40 steps        -1.47 mm   t(9) = -1.66  p = 0.1321 | Wilcoxon p = 0.1602 | better in 3/10
+  AP  least squares  refitted, last 40 steps        -0.12 mm   t(9) = -0.06  p = 0.9554 | Wilcoxon p = 0.1055 | better in 8/10
+  ML  least squares  refitted, last 50 steps        -1.79 mm   t(9) = -2.13  p = 0.0621 | Wilcoxon p = 0.0488 | better in 3/10
+  AP  least squares  refitted, last 50 steps        -1.08 mm   t(9) = -0.55  p = 0.5989 | Wilcoxon p = 0.5566 | better in 6/10
+  ML  linear trend   frozen after 50 steps         +19.41 mm   t(9) =  5.30  p = 0.0005 | Wilcoxon p = 0.0020 | better in 10/10
+  AP  linear trend   frozen after 50 steps         +14.35 mm   t(9) =  5.81  p = 0.0003 | Wilcoxon p = 0.0020 | better in 10/10
+  ML  linear trend   refitted, all steps            -1.97 mm   t(9) = -2.54  p = 0.0317 | Wilcoxon p = 0.0137 | better in 2/10
+  AP  linear trend   refitted, all steps            -1.93 mm   t(9) = -1.27  p = 0.2347 | Wilcoxon p = 0.3223 | better in 5/10
+  ML  linear trend   refitted, last 10 steps        +9.12 mm   t(9) =  4.57  p = 0.0013 | Wilcoxon p = 0.0039 | better in 9/10
+  AP  linear trend   refitted, last 10 steps       +13.77 mm   t(9) =  4.54  p = 0.0014 | Wilcoxon p = 0.0059 | better in 9/10
+  ML  linear trend   refitted, last 20 steps        +1.64 mm   t(9) =  1.66  p = 0.1320 | Wilcoxon p = 0.1055 | better in 8/10
+  AP  linear trend   refitted, last 20 steps        +4.18 mm   t(9) =  1.76  p = 0.1130 | Wilcoxon p = 0.0840 | better in 9/10
+  ML  linear trend   refitted, last 30 steps        +0.17 mm   t(9) =  0.18  p = 0.8597 | Wilcoxon p = 0.5566 | better in 6/10
+  AP  linear trend   refitted, last 30 steps        +1.01 mm   t(9) =  0.50  p = 0.6317 | Wilcoxon p = 0.0840 | better in 9/10
+  ML  linear trend   refitted, last 40 steps        -0.66 mm   t(9) = -0.73  p = 0.4848 | Wilcoxon p = 0.7695 | better in 5/10
+  AP  linear trend   refitted, last 40 steps        -0.17 mm   t(9) = -0.08  p = 0.9366 | Wilcoxon p = 0.1309 | better in 8/10
+  ML  linear trend   refitted, last 50 steps        -1.11 mm   t(9) = -1.30  p = 0.2261 | Wilcoxon p = 0.3750 | better in 4/10
+  AP  linear trend   refitted, last 50 steps        -0.97 mm   t(9) = -0.48  p = 0.6428 | Wilcoxon p = 0.3223 | better in 7/10
+  ML: best A rule LR_expand (28.5 mm); SFP better than 4, worse than 4 ['LR_expand', 'LS_expand', 'LS_window50', 'MA_expand']
+  AP: best A rule MA_expand (36.5 mm); SFP better than 5, worse than 0 []
+
+Fitted against pendulum weights, the same rule and scheme (+: fitted weights better)
+  ML  moving average frozen after 50 steps          +0.19 mm   t(9) =  0.50  p = 0.6284 | Wilcoxon p = 0.8457 | better in 6/10
+  AP  moving average frozen after 50 steps          -1.30 mm   t(9) = -1.26  p = 0.2397 | Wilcoxon p = 0.2754 | better in 3/10
+  ML  moving average refitted, all steps            +1.64 mm   t(9) =  2.68  p = 0.0253 | Wilcoxon p = 0.0059 | better in 9/10
+  AP  moving average refitted, all steps            +2.00 mm   t(9) =  1.37  p = 0.2040 | Wilcoxon p = 0.1309 | better in 8/10
+  ML  moving average refitted, last 10 steps        -3.15 mm   t(9) = -5.10  p = 0.0006 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  moving average refitted, last 10 steps        -7.67 mm   t(9) = -5.15  p = 0.0006 | Wilcoxon p = 0.0020 | better in 0/10
+  ML  moving average refitted, last 20 steps        -0.34 mm   t(9) = -0.98  p = 0.3509 | Wilcoxon p = 0.3223 | better in 3/10
+  AP  moving average refitted, last 20 steps        -3.04 mm   t(9) = -3.49  p = 0.0068 | Wilcoxon p = 0.0098 | better in 1/10
+  ML  moving average refitted, last 30 steps        +0.22 mm   t(9) =  0.71  p = 0.4943 | Wilcoxon p = 0.6953 | better in 6/10
+  AP  moving average refitted, last 30 steps        -0.83 mm   t(9) = -1.35  p = 0.2112 | Wilcoxon p = 0.1309 | better in 2/10
+  ML  moving average refitted, last 40 steps        +0.57 mm   t(9) =  1.57  p = 0.1511 | Wilcoxon p = 0.1934 | better in 7/10
+  AP  moving average refitted, last 40 steps        -0.01 mm   t(9) = -0.01  p = 0.9900 | Wilcoxon p = 0.4316 | better in 3/10
+  ML  moving average refitted, last 50 steps        +0.83 mm   t(9) =  2.28  p = 0.0489 | Wilcoxon p = 0.0645 | better in 7/10
+  AP  moving average refitted, last 50 steps        +0.73 mm   t(9) =  0.76  p = 0.4688 | Wilcoxon p = 1.0000 | better in 4/10
+  ML  least squares  frozen after 50 steps          +0.16 mm   t(9) =  0.47  p = 0.6499 | Wilcoxon p = 0.6953 | better in 6/10
+  AP  least squares  frozen after 50 steps          -2.39 mm   t(9) = -1.31  p = 0.2214 | Wilcoxon p = 0.1055 | better in 2/10
+  ML  least squares  refitted, all steps            +1.25 mm   t(9) =  3.48  p = 0.0069 | Wilcoxon p = 0.0059 | better in 9/10
+  AP  least squares  refitted, all steps            +0.76 mm   t(9) =  1.52  p = 0.1620 | Wilcoxon p = 0.1309 | better in 8/10
+  ML  least squares  refitted, last 10 steps        -3.44 mm   t(9) = -4.30  p = 0.0020 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  least squares  refitted, last 10 steps        +4.15 mm   t(9) =  1.52  p = 0.1639 | Wilcoxon p = 0.3750 | better in 6/10
+  ML  least squares  refitted, last 20 steps        -0.25 mm   t(9) = -0.60  p = 0.5602 | Wilcoxon p = 0.4316 | better in 3/10
+  AP  least squares  refitted, last 20 steps        -3.62 mm   t(9) = -3.36  p = 0.0084 | Wilcoxon p = 0.0039 | better in 1/10
+  ML  least squares  refitted, last 30 steps        +0.30 mm   t(9) =  0.80  p = 0.4458 | Wilcoxon p = 0.6250 | better in 6/10
+  AP  least squares  refitted, last 30 steps        -1.26 mm   t(9) = -3.58  p = 0.0060 | Wilcoxon p = 0.0137 | better in 2/10
+  ML  least squares  refitted, last 40 steps        +0.61 mm   t(9) =  1.43  p = 0.1875 | Wilcoxon p = 0.2754 | better in 7/10
+  AP  least squares  refitted, last 40 steps        -0.72 mm   t(9) = -1.49  p = 0.1692 | Wilcoxon p = 0.1934 | better in 3/10
+  ML  least squares  refitted, last 50 steps        +0.83 mm   t(9) =  2.06  p = 0.0690 | Wilcoxon p = 0.0645 | better in 7/10
+  AP  least squares  refitted, last 50 steps        +0.02 mm   t(9) =  0.04  p = 0.9700 | Wilcoxon p = 0.8457 | better in 3/10
+  ML  linear trend   frozen after 50 steps          -0.69 mm   t(9) = -0.24  p = 0.8167 | Wilcoxon p = 0.8457 | better in 4/10
+  AP  linear trend   frozen after 50 steps          +2.23 mm   t(9) =  0.74  p = 0.4790 | Wilcoxon p = 0.4922 | better in 7/10
+  ML  linear trend   refitted, all steps            +1.28 mm   t(9) =  3.21  p = 0.0107 | Wilcoxon p = 0.0098 | better in 8/10
+  AP  linear trend   refitted, all steps            +1.12 mm   t(9) =  1.78  p = 0.1090 | Wilcoxon p = 0.1309 | better in 8/10
+  ML  linear trend   refitted, last 10 steps        -4.59 mm   t(9) = -3.85  p = 0.0039 | Wilcoxon p = 0.0039 | better in 1/10
+  AP  linear trend   refitted, last 10 steps        -8.56 mm   t(9) = -6.86  p = 0.0001 | Wilcoxon p = 0.0020 | better in 0/10
+  ML  linear trend   refitted, last 20 steps        -0.44 mm   t(9) = -1.08  p = 0.3078 | Wilcoxon p = 0.2324 | better in 3/10
+  AP  linear trend   refitted, last 20 steps        -3.20 mm   t(9) = -4.46  p = 0.0016 | Wilcoxon p = 0.0020 | better in 0/10
+  ML  linear trend   refitted, last 30 steps        +0.17 mm   t(9) =  0.43  p = 0.6742 | Wilcoxon p = 0.9219 | better in 5/10
+  AP  linear trend   refitted, last 30 steps        -1.08 mm   t(9) = -2.70  p = 0.0243 | Wilcoxon p = 0.0273 | better in 3/10
+  ML  linear trend   refitted, last 40 steps        +0.47 mm   t(9) =  1.18  p = 0.2676 | Wilcoxon p = 0.3750 | better in 6/10
+  AP  linear trend   refitted, last 40 steps        -0.50 mm   t(9) = -1.01  p = 0.3410 | Wilcoxon p = 0.4316 | better in 3/10
+  ML  linear trend   refitted, last 50 steps        +0.67 mm   t(9) =  1.66  p = 0.1304 | Wilcoxon p = 0.1602 | better in 6/10
+  AP  linear trend   refitted, last 50 steps        +0.13 mm   t(9) =  0.26  p = 0.7999 | Wilcoxon p = 0.9219 | better in 4/10
+
+Calibration length: both calibrated once on the first n steps and frozen, scored from step 100 (+: regression better)
+  ML  calibrated on 10 steps                        -5.77 mm   t(9) = -2.14  p = 0.0614 | Wilcoxon p = 0.0059 | better in 1/10
+  AP  calibrated on 10 steps                        -2.91 mm   t(9) = -1.96  p = 0.0815 | Wilcoxon p = 0.2324 | better in 5/10
+  ML  calibrated on 20 steps                        -3.24 mm   t(9) = -2.38  p = 0.0413 | Wilcoxon p = 0.0039 | better in 1/10
+  AP  calibrated on 20 steps                        -2.60 mm   t(9) = -2.60  p = 0.0287 | Wilcoxon p = 0.0273 | better in 2/10
+  ML  calibrated on 30 steps                        -1.35 mm   t(9) = -1.55  p = 0.1549 | Wilcoxon p = 0.1055 | better in 3/10
+  AP  calibrated on 30 steps                        -4.73 mm   t(9) = -2.01  p = 0.0755 | Wilcoxon p = 0.0039 | better in 1/10
+  ML  calibrated on 50 steps                        -0.20 mm   t(9) = -0.41  p = 0.6927 | Wilcoxon p = 0.8457 | better in 6/10
+  AP  calibrated on 50 steps                        -2.10 mm   t(9) = -1.53  p = 0.1609 | Wilcoxon p = 0.0840 | better in 2/10
+  ML  calibrated on 100 steps                       +1.24 mm   t(9) =  1.16  p = 0.2758 | Wilcoxon p = 0.3750 | better in 6/10
+  AP  calibrated on 100 steps                       +0.19 mm   t(9) =  0.28  p = 0.7882 | Wilcoxon p = 0.8457 | better in 5/10
+
+Learning curve: both refitted from a cell's first step; RMSE for a step with i same-foot steps before it
+  ML       3-4 steps before: SFP   21.1  WS  132.8  SFP better in 10/10  Wilcoxon p = 0.0020
+  ML       5-9 steps before: SFP   21.2  WS   23.1  SFP better in  6/10  Wilcoxon p = 0.2754
+  ML     10-19 steps before: SFP   27.6  WS   29.9  SFP better in  8/10  Wilcoxon p = 0.0273
+  ML     20-29 steps before: SFP   31.9  WS   32.4  SFP better in  7/10  Wilcoxon p = 0.3223
+  ML     30-49 steps before: SFP   29.9  WS   30.5  SFP better in  7/10  Wilcoxon p = 0.1934
+  ML     50-99 steps before: SFP   32.4  WS   30.4  SFP better in  0/10  Wilcoxon p = 0.0020
+  ML      100+ steps before: SFP   30.7  WS   29.1  SFP better in  2/10  Wilcoxon p = 0.0273
+  AP       3-4 steps before: SFP   20.3  WS   97.4  SFP better in 10/10  Wilcoxon p = 0.0020
+  AP       5-9 steps before: SFP   17.4  WS   23.2  SFP better in  8/10  Wilcoxon p = 0.0137
+  AP     10-19 steps before: SFP   24.5  WS   25.1  SFP better in  7/10  Wilcoxon p = 0.4922
+  AP     20-29 steps before: SFP   37.0  WS   40.5  SFP better in  4/10  Wilcoxon p = 1.0000
+  AP     30-49 steps before: SFP   36.3  WS   37.6  SFP better in  7/10  Wilcoxon p = 0.2324
+  AP     50-99 steps before: SFP   42.6  WS   40.4  SFP better in  2/10  Wilcoxon p = 0.0488
+  AP      100+ steps before: SFP   39.7  WS   37.9  SFP better in  3/10  Wilcoxon p = 0.4316
+
+Transfer: calibrated on one whole block, applied to another block of the same participant and side
+  ML  transferred to another block                  +0.68 mm   t(8) =  0.77  p = 0.4613 | Wilcoxon p = 0.3008 | better in 6/9
+  AP  transferred to another block                  +3.38 mm   t(8) =  2.30  p = 0.0507 | Wilcoxon p = 0.0273 | better in 7/9
+
+Fitted weights (whole-cell Wang & Srinivasan fits) against the pendulum's 1 and 1/w0
+  ML  position b1 median 1.13 (IQR 0.85-1.32); velocity b2*w0 median 1.05 (IQR 0.65-1.57); a participant's blocks differ by a median 0.86 x 1/w0
+  AP  position b1 median 0.80 (IQR 0.59-1.03); velocity b2*w0 median 1.05 (IQR 0.79-1.35); a participant's blocks differ by a median 0.92 x 1/w0
+
+Ordered sequence (B): each step tested against the rule it extends, stopping at the first non-rejection (Wilcoxon, alpha 0.05)
+  ML:
+    update the mean (frozen -> refitted)      +1.83 mm  t p = 0.043  Wilcoxon p = 0.004  9/10  rejected, continue
+    add one lag (K = 0 -> 1)                  +0.66 mm  t p = 0.179  Wilcoxon p = 0.322  6/10  not rejected, stop
+    add a second lag (K = 1 -> 2)             +0.11 mm  t p = 0.456  Wilcoxon p = 0.922  5/10  (after the stop)
+    add a third lag (K = 2 -> 3)              +0.12 mm  t p = 0.342  Wilcoxon p = 0.846  5/10  (after the stop)
+    selected: moving average refitted, all steps
+  AP:
+    update the mean (frozen -> refitted)      +2.50 mm  t p = 0.145  Wilcoxon p = 0.002  10/10  rejected, continue
+    add one lag (K = 0 -> 1)                  +1.05 mm  t p = 0.401  Wilcoxon p = 1.000  5/10  not rejected, stop
+    add a second lag (K = 1 -> 2)             +0.10 mm  t p = 0.735  Wilcoxon p = 0.084  1/10  (after the stop)
+    add a third lag (K = 2 -> 3)              +0.03 mm  t p = 0.826  Wilcoxon p = 0.084  1/10  (after the stop)
+    selected: moving average refitted, all steps
+
+The first lag, K = 0 -> K = 1, per participant (+: the lag helps)
+  ML  P05_1 -0.30  P07_1 -0.16  P03_1 -0.11  P01_1 -0.08  P04_1 +0.00  P09_1 +0.13  P06_1 +0.20  P10_1 +0.76  P08_1 +1.84  P02_1 +4.33
+       mean +0.66 | median +0.06 | K = 1 better in 6/10 | t p = 0.179, Wilcoxon p = 0.322
+  AP  P03_1 -1.04  P09_1 -0.35  P10_1 -0.27  P06_1 -0.12  P07_1 -0.11  P08_1 +0.05  P05_1 +0.11  P04_1 +0.16  P01_1 +0.36  P02_1 +11.72
+       mean +1.05 | median -0.03 | K = 1 better in 5/10 | t p = 0.401, Wilcoxon p = 1.000
+
+Lags against K = 0
+  ML  least squares  refitted, all steps            +0.66 mm   t(9) =  1.46  p = 0.1788 | Wilcoxon p = 0.3223 | better in 6/10
+  AP  least squares  refitted, all steps            +1.05 mm   t(9) =  0.88  p = 0.4006 | Wilcoxon p = 1.0000 | better in 5/10
+  ML  two lags, refitted, all steps                 +0.77 mm   t(9) =  1.32  p = 0.2178 | Wilcoxon p = 0.2754 | better in 7/10
+  AP  two lags, refitted, all steps                 +1.15 mm   t(9) =  0.78  p = 0.4566 | Wilcoxon p = 0.3750 | better in 3/10
+  ML  three lags, refitted, all steps               +0.89 mm   t(9) =  1.29  p = 0.2288 | Wilcoxon p = 0.2754 | better in 7/10
+  AP  three lags, refitted, all steps               +1.18 mm   t(9) =  0.73  p = 0.4825 | Wilcoxon p = 0.1934 | better in 3/10
+
+Refitted rules (B, all steps)
+  ML: MA 30.5  LS 29.8  trend 29.8  spread 0.7 mm | best constant 29.6
+  AP: MA 38.5  LS 37.4  trend 37.7  spread 1.1 mm | best constant 37.0
+
+Frozen against refitted, within each method (B)
+  ML  MA: frozen -> refitted                        +1.83 mm   t(9) =  2.35  p = 0.0431 | Wilcoxon p = 0.0039 | better in 9/10
+  AP  MA: frozen -> refitted                        +2.50 mm   t(9) =  1.60  p = 0.1447 | Wilcoxon p = 0.0020 | better in 10/10
+  ML  LS: frozen -> refitted                        +2.65 mm   t(9) =  1.81  p = 0.1044 | Wilcoxon p = 0.0020 | better in 10/10
+  AP  LS: frozen -> refitted                        +2.92 mm   t(9) =  1.57  p = 0.1506 | Wilcoxon p = 0.0020 | better in 10/10
+  ML  LR: frozen -> refitted                       +19.42 mm   t(9) =  8.64  p = 0.0000 | Wilcoxon p = 0.0020 | better in 10/10
+  AP  LR: frozen -> refitted                       +17.39 mm   t(9) =  7.96  p = 0.0000 | Wilcoxon p = 0.0020 | better in 10/10
+
+All steps so far against the last N only, within each method (+: the window better)
+  ML  B MA: all steps -> last 10                    +0.22 mm   t(9) =  0.25  p = 0.8085 | Wilcoxon p = 0.2754 | better in 3/10
+  AP  B MA: all steps -> last 10                    +0.65 mm   t(9) =  0.35  p = 0.7347 | Wilcoxon p = 0.1055 | better in 2/10
+  ML  B MA: all steps -> last 20                    +0.85 mm   t(9) =  1.08  p = 0.3102 | Wilcoxon p = 0.5566 | better in 6/10
+  AP  B MA: all steps -> last 20                    +1.40 mm   t(9) =  0.85  p = 0.4158 | Wilcoxon p = 0.5566 | better in 3/10
+  ML  B MA: all steps -> last 30                    +0.98 mm   t(9) =  1.39  p = 0.1965 | Wilcoxon p = 0.1055 | better in 7/10
+  AP  B MA: all steps -> last 30                    +1.45 mm   t(9) =  1.03  p = 0.3311 | Wilcoxon p = 0.4316 | better in 5/10
+  ML  B MA: all steps -> last 40                    +0.94 mm   t(9) =  1.53  p = 0.1608 | Wilcoxon p = 0.0645 | better in 7/10
+  AP  B MA: all steps -> last 40                    +1.22 mm   t(9) =  1.02  p = 0.3351 | Wilcoxon p = 0.6953 | better in 5/10
+  ML  B MA: all steps -> last 50                    +0.87 mm   t(9) =  1.61  p = 0.1425 | Wilcoxon p = 0.0273 | better in 8/10
+  AP  B MA: all steps -> last 50                    +1.10 mm   t(9) =  1.12  p = 0.2898 | Wilcoxon p = 0.1934 | better in 6/10
+  ML  B LS: all steps -> last 10                    -3.84 mm   t(9) = -4.88  p = 0.0009 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  B LS: all steps -> last 10                   -20.11 mm   t(9) = -4.69  p = 0.0011 | Wilcoxon p = 0.0020 | better in 0/10
+  ML  B LS: all steps -> last 20                    -0.54 mm   t(9) = -1.31  p = 0.2222 | Wilcoxon p = 0.1309 | better in 2/10
+  AP  B LS: all steps -> last 20                    -2.39 mm   t(9) = -2.03  p = 0.0730 | Wilcoxon p = 0.0488 | better in 1/10
+  ML  B LS: all steps -> last 30                    -0.01 mm   t(9) = -0.03  p = 0.9761 | Wilcoxon p = 0.4922 | better in 3/10
+  AP  B LS: all steps -> last 30                    -0.67 mm   t(9) = -0.95  p = 0.3689 | Wilcoxon p = 0.0840 | better in 1/10
+  ML  B LS: all steps -> last 40                    +0.20 mm   t(9) =  0.65  p = 0.5291 | Wilcoxon p = 0.6953 | better in 3/10
+  AP  B LS: all steps -> last 40                    -0.21 mm   t(9) = -0.37  p = 0.7186 | Wilcoxon p = 0.1602 | better in 3/10
+  ML  B LS: all steps -> last 50                    +0.30 mm   t(9) =  1.06  p = 0.3166 | Wilcoxon p = 0.5566 | better in 6/10
+  AP  B LS: all steps -> last 50                    +0.01 mm   t(9) =  0.02  p = 0.9852 | Wilcoxon p = 0.2754 | better in 3/10
+  ML  B LR: all steps -> last 10                    -5.22 mm   t(9) = -7.78  p = 0.0000 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  B LR: all steps -> last 10                    -6.02 mm   t(9) = -5.31  p = 0.0005 | Wilcoxon p = 0.0039 | better in 1/10
+  ML  B LR: all steps -> last 20                    -1.89 mm   t(9) = -5.20  p = 0.0006 | Wilcoxon p = 0.0039 | better in 1/10
+  AP  B LR: all steps -> last 20                    -1.79 mm   t(9) = -1.93  p = 0.0862 | Wilcoxon p = 0.0840 | better in 1/10
+  ML  B LR: all steps -> last 30                    -1.04 mm   t(9) = -3.62  p = 0.0056 | Wilcoxon p = 0.0137 | better in 1/10
+  AP  B LR: all steps -> last 30                    -0.75 mm   t(9) = -0.90  p = 0.3938 | Wilcoxon p = 0.0840 | better in 1/10
+  ML  B LR: all steps -> last 40                    -0.50 mm   t(9) = -2.24  p = 0.0523 | Wilcoxon p = 0.0645 | better in 1/10
+  AP  B LR: all steps -> last 40                    -0.14 mm   t(9) = -0.19  p = 0.8535 | Wilcoxon p = 0.0840 | better in 1/10
+  ML  B LR: all steps -> last 50                    -0.26 mm   t(9) = -1.46  p = 0.1786 | Wilcoxon p = 0.0840 | better in 1/10
+  AP  B LR: all steps -> last 50                    +0.03 mm   t(9) =  0.05  p = 0.9639 | Wilcoxon p = 0.1055 | better in 2/10
+  ML  A MA: all steps -> last 10                    -4.57 mm   t(9) = -6.66  p = 0.0001 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  A MA: all steps -> last 10                    -9.02 mm   t(9) = -4.61  p = 0.0013 | Wilcoxon p = 0.0039 | better in 1/10
+  ML  A MA: all steps -> last 20                    -1.13 mm   t(9) = -3.85  p = 0.0039 | Wilcoxon p = 0.0098 | better in 2/10
+  AP  A MA: all steps -> last 20                    -3.64 mm   t(9) = -3.84  p = 0.0039 | Wilcoxon p = 0.0195 | better in 1/10
+  ML  A MA: all steps -> last 30                    -0.44 mm   t(9) = -1.57  p = 0.1510 | Wilcoxon p = 0.1602 | better in 2/10
+  AP  A MA: all steps -> last 30                    -1.38 mm   t(9) = -2.12  p = 0.0631 | Wilcoxon p = 0.1055 | better in 2/10
+  ML  A MA: all steps -> last 40                    -0.13 mm   t(9) = -0.41  p = 0.6897 | Wilcoxon p = 0.5566 | better in 4/10
+  AP  A MA: all steps -> last 40                    -0.79 mm   t(9) = -1.34  p = 0.2135 | Wilcoxon p = 0.1055 | better in 2/10
+  ML  A MA: all steps -> last 50                    +0.06 mm   t(9) =  0.20  p = 0.8446 | Wilcoxon p = 1.0000 | better in 5/10
+  AP  A MA: all steps -> last 50                    -0.16 mm   t(9) = -0.31  p = 0.7605 | Wilcoxon p = 0.2324 | better in 2/10
+  ML  A LS: all steps -> last 10                    -8.52 mm   t(9) = -6.52  p = 0.0001 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  A LS: all steps -> last 10                   -16.72 mm   t(9) = -6.33  p = 0.0001 | Wilcoxon p = 0.0020 | better in 0/10
+  ML  A LS: all steps -> last 20                    -2.04 mm   t(9) = -5.89  p = 0.0002 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  A LS: all steps -> last 20                    -6.77 mm   t(9) = -4.30  p = 0.0020 | Wilcoxon p = 0.0039 | better in 1/10
+  ML  A LS: all steps -> last 30                    -0.96 mm   t(9) = -2.78  p = 0.0213 | Wilcoxon p = 0.0488 | better in 2/10
+  AP  A LS: all steps -> last 30                    -2.69 mm   t(9) = -3.18  p = 0.0112 | Wilcoxon p = 0.0273 | better in 1/10
+  ML  A LS: all steps -> last 40                    -0.44 mm   t(9) = -1.20  p = 0.2601 | Wilcoxon p = 0.2324 | better in 3/10
+  AP  A LS: all steps -> last 40                    -1.69 mm   t(9) = -2.40  p = 0.0396 | Wilcoxon p = 0.0645 | better in 1/10
+  ML  A LS: all steps -> last 50                    -0.12 mm   t(9) = -0.37  p = 0.7171 | Wilcoxon p = 0.6250 | better in 3/10
+  AP  A LS: all steps -> last 50                    -0.73 mm   t(9) = -1.20  p = 0.2609 | Wilcoxon p = 0.1055 | better in 2/10
+  ML  A LR: all steps -> last 10                   -11.09 mm   t(9) = -7.34  p = 0.0000 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  A LR: all steps -> last 10                   -15.70 mm   t(9) = -8.01  p = 0.0000 | Wilcoxon p = 0.0020 | better in 0/10
+  ML  A LR: all steps -> last 20                    -3.61 mm   t(9) = -9.63  p = 0.0000 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  A LR: all steps -> last 20                    -6.11 mm   t(9) = -6.14  p = 0.0002 | Wilcoxon p = 0.0039 | better in 1/10
+  ML  A LR: all steps -> last 30                    -2.14 mm   t(9) = -7.27  p = 0.0000 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  A LR: all steps -> last 30                    -2.94 mm   t(9) = -4.50  p = 0.0015 | Wilcoxon p = 0.0059 | better in 1/10
+  ML  A LR: all steps -> last 40                    -1.31 mm   t(9) = -5.99  p = 0.0002 | Wilcoxon p = 0.0039 | better in 1/10
+  AP  A LR: all steps -> last 40                    -1.76 mm   t(9) = -3.06  p = 0.0136 | Wilcoxon p = 0.0645 | better in 1/10
+  ML  A LR: all steps -> last 50                    -0.86 mm   t(9) = -5.53  p = 0.0004 | Wilcoxon p = 0.0020 | better in 0/10
+  AP  A LR: all steps -> last 50                    -0.95 mm   t(9) = -1.63  p = 0.1373 | Wilcoxon p = 0.0840 | better in 1/10
+
+Velocity term under the selected rule: sacrum position alone against the XCoM
+  ML  sacrum position only  36.0 -> XCoM  30.5 mm  (+5.45 mm, t(9) = 3.72, p = 0.0048, Wilcoxon p = 0.0098, better in 9/10)
+  AP  sacrum position only  42.5 -> XCoM  38.5 mm  (+3.98 mm, t(9) = 2.68, p = 0.0251, Wilcoxon p = 0.0488, better in 9/10)
+
+SPE under the selected rule (ML MA_expand, AP MA_expand)
+  ML  SPE SD 29.4 +- 7.5 mm (range 17.2-42.2) | held-out bias 3.7 mm
+  AP  SPE SD 37.0 +- 9.2 mm (range 25.7-49.6) | held-out bias 4.9 mm
+  obstacle blocks, other steps against crossing steps:
+  ML  SPE SD 29 -> 48 mm (p = 0.0015, higher in 10/10); target from past landings only 49 -> 65 mm (ratios differ p = 0.0470)
+  AP  SPE SD 31 -> 98 mm (p = 0.0001, higher in 10/10); target from past landings only 74 -> 122 mm (ratios differ p = 0.0004)
+
+Per participant, held-out RMSE (mm): Wang & Srinivasan (refitted, all steps) / SFP
+  ML   P01_1 30.1/30.9  P02_1 28.0/34.4  P03_1 28.2/28.7  P04_1 20.6/21.2  P05_1 42.1/42.2  P06_1 25.6/28.9  P07_1 26.1/26.1  P08_1 16.3/18.1  P09_1 37.2/38.8  P10_1 34.5/35.8
+  AP   P01_1 27.1/27.4  P02_1 43.8/58.3  P03_1 47.9/48.1  P04_1 23.9/25.9  P05_1 37.8/37.9  P06_1 41.7/40.4  P07_1 28.8/29.0  P08_1 26.3/27.6  P09_1 41.2/40.5  P10_1 46.4/50.0
